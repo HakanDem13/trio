@@ -1,0 +1,19 @@
+# ~/.config/peers-mcp/profiles.toml
+# Shared by all projects. Per-project context belongs in each repo's AGENTS.md.
+
+[profiles.default]
+claude_role = "Software architecture, API/design and user-experience reviewer."
+gemini_role = "Performance, testing and edge-case reviewer."
+max_items = 5
+max_words_per_item = 40
+max_brief_words = 300     # brief = goal + constraints + decision question
+max_context_words = 120   # short project context passed by the lead agent
+language = "tr"
+
+[profiles.android-tv]
+claude_role = "Android TV architecture and UX reviewer: D-pad focus, navigation, Leanback/Compose for TV."
+gemini_role = "Android performance and test reviewer: cold start, memory, list rendering, instrumentation tests."
+
+[profiles.data]
+claude_role = "Data pipeline design and API reviewer."
+gemini_role = "Data quality, performance and test-case reviewer (nulls, skew, large inputs)."

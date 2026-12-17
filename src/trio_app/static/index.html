@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="__TRIO_LANG__" data-token="__TRIO_TOKEN__" data-version="__TRIO_VERSION__" data-theme-pref="__TRIO_THEME__">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Trio</title>
+<link rel="icon" href="/static/img/trio-mark.svg" type="image/svg+xml">
+<script>
+  // Resolve the theme before first paint so there is no flash.
+  (function () {
+    var d = document.documentElement, p = d.dataset.themePref || "system";
+    var dark = p === "dark" || (p === "system" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    d.dataset.theme = dark ? "dark" : "light";
+  })();
+</script>
+<link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+<noscript>Trio needs JavaScript.</noscript>
+<script type="module" src="/static/js/app.js"></script>
+</body>
+</html>
